@@ -1,0 +1,17 @@
+[workspace]
+authors = ["Laura Haetzel"]
+channels = ["conda-forge"]
+name = "teaching_module_pixi"
+platforms = ["osx-arm64", "win-64", "linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+numpy = ">=2.5.5,<3"
+pandas = ">=3.1.2,<4"
+matplotlib = ">=3.11.2,<4"
+pynwb = ">=4.2.0,<5"
+scipy = ">=1.18.1,<2"
+ipykernel = ">=7.4.0,<8"
+dandi = ">=0.84.0,<0.85"
