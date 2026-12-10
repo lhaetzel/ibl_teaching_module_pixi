@@ -14,4 +14,6 @@ matplotlib = ">=3.11.2,<4"
 pynwb = ">=4.2.0,<5"
 scipy = ">=1.18.1,<2"
 ipykernel = ">=7.4.0,<8"
-dandi = ">=0.84.0,<0.85"
+
+[pypi-dependencies]
+dandi = ">=0.85.0"

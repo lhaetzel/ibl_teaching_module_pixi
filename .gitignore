@@ -1,3 +1,6 @@
 # pixi environments
 .pixi/*
 !.pixi/config.toml
+__pycache__/*
+
+data/sub-CSHL052_ses-4b00df29-3769-43be-bb40-128b1cba6d35_desc-processed_behavior+ecephys.nwb
