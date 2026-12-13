@@ -34,7 +34,7 @@ conda activate teaching_module_pixi
 
 Open [`01_IBL_NWB_final.ipynb`](01_IBL_NWB_final.ipynb) from this folder and select the `teaching_module_pixi` environment as the notebook's Python kernel (the Pixi environment if you used Pixi).
 
-The example data file is already available in the `data` folder, so you do not need to download it separately. Run the notebook cell by cell and focus on understanding what the code is doing. There are also suggestions of optional exercises you can complete if you want an additional challenge. Feel free to modify the existing code to play around with it.
+The example data file is already available in the `data` folder (Option 1). You can also try to download the file yourself from DANDI (Option 2). Run the notebook cell by cell and focus on understanding what the code is doing. There are also suggestions of optional exercises you can complete if you want an additional challenge. Feel free to modify the existing code to play around with it.
 
 ## Learning goals
 
@@ -57,7 +57,7 @@ The notebook uses [`data/02_MGB_only_modules_sub.nwb`](data/02_MGB_only_modules_
 
 ## Useful links
 
-- [Interactive IBL Data Explorer](https://viz.internationalbrainlab.org/app?spikesorting=ss_2024-05-06), search for session ID `4b00df29-3769-43be-bb40-128b1cba6d35` to see the experiment and recordings.
+- [Interactive IBL Data Explorer](https://viz.internationalbrainlab.org/app?spikesorting=ss_2024-05-06), search for session ID `eid:4b00df29-3769-43be-bb40-128b1cba6d35` (you can copy paste this into the search field) to see the experiment and recordings.
 - [IBL data and resources](https://iblcore.org/resources/data/).
 -  [DANDI archive](https://dandiarchive.org/dandiset/000409/0.260309.1324/files?location=sub-CSHL052&page=1)
 
