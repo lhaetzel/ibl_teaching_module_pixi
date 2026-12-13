@@ -34,7 +34,7 @@ conda activate teaching_module_pixi
 
 Open [`01_IBL_NWB_final.ipynb`](01_IBL_NWB_final.ipynb) from this folder and select the `teaching_module_pixi` environment as the notebook's Python kernel (the Pixi environment if you used Pixi).
 
-The example data file is already available in the `data` folder, so you do not need to download it separately. Run the notebook cell by cell and focus on understanding what the code is doing. There are also suggestions of optional exercises you can complete if you want an additional challenge. Feel free to modify the existing code to play around with it. If you want to keep your work, make sure to save your changes and download the notebook at the end of the day.
+The example data file is already available in the `data` folder, so you do not need to download it separately. Run the notebook cell by cell and focus on understanding what the code is doing. There are also suggestions of optional exercises you can complete if you want an additional challenge. Feel free to modify the existing code to play around with it.
 
 ## Learning goals
 
